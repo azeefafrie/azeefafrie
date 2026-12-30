@@ -4,6 +4,12 @@ I’m a final-year BEng Computer Systems Engineering student at the University o
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/azeef-afrie-7a0b78368/)
 
+## Featured code
+
+[Device log triage in Python](https://github.com/azeefafrie/device-log-triage)
+
+Run two alert rules against eight synthetic scenarios and see which incidents each misses. The demo includes nine automated tests and a breakdown of false alarms. It is a separate portfolio example inspired by my final-year project.
+
 ## Healthcare device security
 
 **How can a monitoring system tell a legitimate hospital backup from a suspicious data transfer?**
